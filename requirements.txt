@@ -1,0 +1,8 @@
+mlflow==3.4.0
+scikit-learn==1.8.0
+pandas==2.2.3
+numpy==2.3.5
+matplotlib==3.10.8
+SQLAlchemy==2.0.44
+boto3==1.42.14
+psycopg2-binary==2.9.11

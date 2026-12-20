@@ -1,0 +1,71 @@
+[
+  {
+    "run_id": "01f266e467a743b4a722a4fe773f2333",
+    "name": "final-test",
+    "params": {
+      "k": "100",
+      "max_samples": "1024"
+    },
+    "metrics": {
+      "test_false_alarms": 60.0,
+      "test_hits": 40.0,
+      "test_precision_at_k": 0.4,
+      "test_recall_at_k": 0.8,
+      "test_roc_auc": 0.9656848484848486
+    }
+  },
+  {
+    "run_id": "31216337676a4a3cb2df985490e46938",
+    "name": "iforest-1024",
+    "params": {
+      "k": "80",
+      "max_samples": "1024",
+      "model_type": "IsolationForest",
+      "n_estimators": "100",
+      "random_state": "42"
+    },
+    "metrics": {
+      "val_false_alarms": 46.0,
+      "val_hits": 34.0,
+      "val_precision_at_k": 0.425,
+      "val_recall_at_k": 0.85,
+      "val_roc_auc": 0.9680176767676768
+    }
+  },
+  {
+    "run_id": "df168657293e4cb1aefe4d5f3376143e",
+    "name": "iforest-256",
+    "params": {
+      "k": "80",
+      "max_samples": "256",
+      "model_type": "IsolationForest",
+      "n_estimators": "100",
+      "random_state": "42"
+    },
+    "metrics": {
+      "val_false_alarms": 50.0,
+      "val_hits": 30.0,
+      "val_precision_at_k": 0.375,
+      "val_recall_at_k": 0.75,
+      "val_roc_auc": 0.9514898989898989
+    }
+  },
+  {
+    "run_id": "1ba1945110fe4baeac0a9948db1aeda1",
+    "name": "iforest-64",
+    "params": {
+      "k": "80",
+      "max_samples": "64",
+      "model_type": "IsolationForest",
+      "n_estimators": "100",
+      "random_state": "42"
+    },
+    "metrics": {
+      "val_false_alarms": 58.0,
+      "val_hits": 22.0,
+      "val_precision_at_k": 0.275,
+      "val_recall_at_k": 0.55,
+      "val_roc_auc": 0.9329040404040404
+    }
+  }
+]
